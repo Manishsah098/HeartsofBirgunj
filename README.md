@@ -280,7 +280,7 @@ npx nodemon server.js
 
 ---
 
-## 🌐 Production Deployment 
+## 🌐 Production Deployment system
 
 
 Deploying the Kalikamai Youth Society platform to production requires understanding its architecture: it is a stateful Node.js application utilizing an embedded SQLite database (`database.sqlite`) and local filesystem image storage (`assets/`).
